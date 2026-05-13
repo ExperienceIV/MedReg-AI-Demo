@@ -1,0 +1,36 @@
+doctor_model/
+results/
+*.bin
+*.safetensors
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+
+статьи/
+
+.venv/
+venv/
+env/
+
+.idea/
+.vscode/
+.DS_Store
+
+# 🔐 НИКОГДА не коммитим эти файлы!
+.env
+.env.local
+.env.*.local
+.env.*.secret
+
+cases.xlsx
+secret.key
+*.key
+*.xlsx
+
+decrypt_cases.py
+secure_excel_logger.py
+
+# Render
+.render

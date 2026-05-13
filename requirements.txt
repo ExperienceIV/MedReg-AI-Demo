@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+numpy
+torch
+openpyxl
+cryptography
+pandas
+transformers
+datasets
+accelerate
+huggingface_hub
+safetensors
+python-dotenv==1.0.0
