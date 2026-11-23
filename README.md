@@ -71,7 +71,7 @@ Encrypted patient log creation
 | Confidence Scoring | urgency / recommendation ranking |
 | Secure Logger | encrypted medical request storage |
 
-Medical AI systems require not only model inference but reproducible software architecture, privacy-aware logging and clinically understandable outputs — the same direction emphasized in modern healthcare AI engineering frameworks. :contentReference[oaicite:1]{index=1}
+Medical AI systems require not only model inference but reproducible software architecture, privacy-aware logging and clinically understandable outputs — the same direction emphasized in modern healthcare AI engineering frameworks.
 
 ---
 
