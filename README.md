@@ -27,6 +27,8 @@ The system receives free-form symptom descriptions, analyzes complaint semantics
 
 This solution is designed as a prototype of next-generation digital medical registries and AI-assisted healthcare front desks.
 
+**Demo limitations:** Specialty recommendations are not diagnoses or validated emergency triage decisions. Use synthetic patient names and complaints when testing the demo; do not enter real patient identifiers or medical records. For urgent symptoms, seek appropriate medical care rather than relying on the demo.
+
 ---
 
 ## 🖥 Platform Showcase
