@@ -109,7 +109,7 @@ The platform includes a secure patient request logging mechanism designed for pr
 - recommended specialist
 - request timestamp
 
-This creates the foundation for future HIPAA/GDPR-like compliant clinical routing pipelines.
+This prototype does not establish HIPAA or GDPR compliance. Before any clinical deployment, independently verify access controls, encryption and key management, retention and deletion procedures, and the applicable legal requirements. Use synthetic data for demonstrations.
 
 ---
 
